@@ -4,9 +4,86 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Galeria</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css">
     <link rel="stylesheet" href="style.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js"></script>
 </head>
 <body>
-    
+    <header class="header">
+        <div class="header__logo-box">
+            <img src="img/natour-logo.png" alt="Natour logo" class="header__logo">
+        </div>
+    </header>
+
+    <section class="gallery">
+        <div class="gallery__item gallery__item--1">
+            <a href="img/image-1.png" class="glightbox" data-gallery="natour-gallery">
+                <img src="img/image-1.png" alt="Obraz numer 1" class="gallery__image">
+            </a>
+        </div>
+        <div class="gallery__item gallery__item--2">
+            <a href="img/image-2.png" class="glightbox" data-gallery="natour-gallery">
+                <img src="img/image-2.png" alt="Obraz numer 2" class="gallery__image">
+            </a>
+        </div>
+        <div class="gallery__item gallery__item--3">
+            <a href="img/image-3.png" class="glightbox" data-gallery="natour-gallery">
+                <img src="img/image-3.png" alt="Obraz numer 3" class="gallery__image">
+            </a>
+        </div>
+        <div class="gallery__item gallery__item--4">
+            <a href="img/image-4.png" class="glightbox" data-gallery="natour-gallery">
+                <img src="img/image-4.png" alt="Obraz numer 4" class="gallery__image">
+            </a>
+        </div>
+        <div class="gallery__item gallery__item--5">
+            <a href="img/image-5.png" class="glightbox" data-gallery="natour-gallery">
+                <img src="img/image-5.png" alt="Obraz numer 5" class="gallery__image">
+            </a>
+        </div>
+        <div class="gallery__item gallery__item--6">
+            <a href="img/image-6.png" class="glightbox" data-gallery="natour-gallery">
+                <img src="img/image-6.png" alt="Obraz numer 6" class="gallery__image">
+            </a>
+        </div>
+        <div class="gallery__item gallery__item--7">
+            <a href="img/image-7.png" class="glightbox" data-gallery="natour-gallery">
+                <img src="img/image-7.png" alt="Obraz numer 7" class="gallery__image">
+            </a>
+        </div>
+        <div class="gallery__item gallery__item--8">
+            <a href="img/image-8.png" class="glightbox" data-gallery="natour-gallery">
+                <img src="img/image-8.png" alt="Obraz numer 8" class="gallery__image">
+            </a>
+        </div>
+        <div class="gallery__item gallery__item--9">
+            <a href="img/image-9.png" class="glightbox" data-gallery="natour-gallery">
+                <img src="img/image-9.png" alt="Obraz numer 9" class="gallery__image">
+            </a>
+        </div>
+        <div class="gallery__item gallery__item--10">
+            <a href="img/image-10.png" class="glightbox" data-gallery="natour-gallery">
+                <img src="img/image-10.png" alt="Obraz numer 10" class="gallery__image">
+            </a>
+        </div>
+        <div class="gallery__item gallery__item--11">
+            <a href="img/image-11.png" class="glightbox" data-gallery="natour-gallery">
+                <img src="img/image-11.png" alt="Obraz numer 11" class="gallery__image">
+            </a>
+        </div>
+        <div class="gallery__item gallery__item--12">
+            <a href="img/image-12.png" class="glightbox" data-gallery="natour-gallery">
+                <img src="img/image-12.png" alt="Obraz numer 12" class="gallery__image">
+            </a>
+        </div>
+    </section>
+
+    <script defer>
+
+        document.addEventListener('DOMContentLoaded', () => {
+        const lightbox = GLightbox();
+    });
+    </script>
+
 </body>
 </html>
